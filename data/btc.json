@@ -1,140 +1,143 @@
 {
   "BTCUSDT": {
     "5m": {
-      "price": 45945.85,
-      "volume": 39.53,
-      "RSI": 39.76,
-      "Stoch_K": 30.27,
-      "Stoch_D": 24.14,
+      "price": 45982.2,
+      "volume": 7.53,
+      "RSI": 59.88,
+      "Stoch_K": 61.89,
+      "Stoch_D": 68.15,
       "MACD": {
-        "line": -115.46051558,
-        "signal": -95.52803319,
-        "histogram": -19.93248238
+        "line": 68.59010606,
+        "signal": 63.84239084,
+        "histogram": 4.74771522
       },
-      "EMA_50": 46243.593619,
-      "EMA_200": 46485.712612,
+      "EMA_50": 45845.902082,
+      "EMA_200": 46072.365226,
       "Bollinger_Bands": {
-        "upper": 46544.512346,
-        "middle": 46138.4905,
-        "lower": 45732.468654,
-        "bandwidth": 1.76
+        "upper": 46084.41828,
+        "middle": 45916.6635,
+        "lower": 45748.90872,
+        "bandwidth": 0.73
       },
-      "Volume_SMA_20": 71.95,
-      "ATR": 127.765,
-      "Williams_R": -69.73,
-      "CCI": -80.85,
+      "Volume_SMA_20": 50.1,
+      "ATR": 67.11214286,
+      "Williams_R": -38.11,
+      "CCI": 58.45,
       "ADX": {
-        "adx": 47.05,
-        "di_plus": 10.42,
-        "di_minus": 28.95
+        "adx": 26.77,
+        "di_plus": 30.96,
+        "di_minus": 17.88
       },
-      "OBV": -1722.61,
+      "OBV": -1657,
       "Support_Resistance": {
-        "resistance": 46472.66,
-        "support": 45775,
-        "resistance_distance_pct": 1.15,
-        "support_distance_pct": 0.37
+        "resistance": 46085.11,
+        "support": 45673.12,
+        "resistance_distance_pct": 0.22,
+        "support_distance_pct": 0.67
       },
       "Parabolic_SAR": {
-        "sar": 45775,
+        "sar": 45845.423957,
+        "trend": 1,
+        "is_bullish": true
+      },
+      "signal": "neutral",
+      "signal_score": 2,
+      "signal_details": [
+        "MACD_bullish",
+        "EMA_death_cross",
+        "Strong_trend",
+        "SAR_bullish",
+        "Low_volume"
+      ]
+    },
+    "15m": {
+      "price": 45982.2,
+      "volume": 7.53,
+      "RSI": 54.61,
+      "Stoch_K": 81.79,
+      "Stoch_D": 85.09,
+      "MACD": {
+        "line": -20.31793291,
+        "signal": -80.35312023,
+        "histogram": 60.03518732
+      },
+      "EMA_50": 46032.466012,
+      "EMA_200": 46511.531848,
+      "Bollinger_Bands": {
+        "upper": 46044.494886,
+        "middle": 45746.488,
+        "lower": 45448.481114,
+        "bandwidth": 1.3
+      },
+      "Volume_SMA_20": 150.08,
+      "ATR": 141.96214286,
+      "Williams_R": -18.21,
+      "CCI": 120.48,
+      "ADX": {
+        "adx": 14.52,
+        "di_plus": 25.35,
+        "di_minus": 18.92
+      },
+      "OBV": -5423.97,
+      "Support_Resistance": {
+        "resistance": 46085.11,
+        "support": 45391.25,
+        "resistance_distance_pct": 0.22,
+        "support_distance_pct": 1.29
+      },
+      "Parabolic_SAR": {
+        "sar": 45610.068356,
         "trend": 1,
         "is_bullish": true
       },
       "signal": "neutral",
       "signal_score": -2,
       "signal_details": [
-        "MACD_bearish",
+        "Stoch_overbought",
+        "MACD_bullish",
         "EMA_death_cross",
-        "Strong_trend",
-        "SAR_bullish"
-      ]
-    },
-    "15m": {
-      "price": 45945.85,
-      "volume": 148.85,
-      "RSI": 35.18,
-      "Stoch_K": 27.11,
-      "Stoch_D": 24.33,
-      "MACD": {
-        "line": -165.79240382,
-        "signal": -127.17626533,
-        "histogram": -38.61613849
-      },
-      "EMA_50": 46455.213253,
-      "EMA_200": 46552.923829,
-      "Bollinger_Bands": {
-        "upper": 46792.550207,
-        "middle": 46304.656,
-        "lower": 45816.761793,
-        "bandwidth": 2.11
-      },
-      "Volume_SMA_20": 193.94,
-      "ATR": 235.64071429,
-      "Williams_R": -72.89,
-      "CCI": -136.09,
-      "ADX": {
-        "adx": 52.26,
-        "di_plus": 11.32,
-        "di_minus": 36.1
-      },
-      "OBV": -2068.43,
-      "Support_Resistance": {
-        "resistance": 46843.9,
-        "support": 45738,
-        "resistance_distance_pct": 1.95,
-        "support_distance_pct": 0.45
-      },
-      "Parabolic_SAR": {
-        "sar": 46561.557439,
-        "trend": -1,
-        "is_bullish": false
-      },
-      "signal": "sell",
-      "signal_score": -4,
-      "signal_details": [
-        "MACD_bearish",
-        "EMA_death_cross",
-        "Strong_trend",
-        "SAR_bearish"
+        "WilliamsR_overbought",
+        "SAR_bullish",
+        "Low_volume"
       ]
     },
     "1h": {
-      "price": 45945.84,
-      "volume": 578.1,
-      "RSI": 40.51,
-      "Stoch_K": 12.2,
-      "Stoch_D": 22.85,
+      "price": 45982.2,
+      "volume": 363.42,
+      "RSI": 44.9,
+      "Stoch_K": 36.74,
+      "Stoch_D": 29.83,
       "MACD": {
-        "line": -136.16110624,
-        "signal": -63.96702033,
-        "histogram": -72.1940859
+        "line": -226.58463424,
+        "signal": -185.1459115,
+        "histogram": -41.43872274
       },
-      "EMA_50": 46437.77022,
-      "EMA_200": 46259.937355,
+      "EMA_50": 46298.235783,
+      "EMA_200": 46239.861067,
       "Bollinger_Bands": {
-        "upper": 47075.969808,
-        "middle": 46488.8265,
-        "lower": 45901.683192,
-        "bandwidth": 2.53
+        "upper": 47158.910177,
+        "middle": 46269.872,
+        "lower": 45380.833823,
+        "bandwidth": 3.84
       },
-      "Volume_SMA_20": 653.65,
-      "ATR": 487.68142857,
-      "Williams_R": -87.8,
-      "CCI": -185.73,
+      "Volume_SMA_20": 744.77,
+      "ATR": 419.14928571,
+      "Williams_R": -63.26,
+      "CCI": -56.89,
       "ADX": {
-        "adx": 29.95,
-        "di_plus": 15.75,
-        "di_minus": 29.23
+        "adx": 19.87,
+        "di_plus": 16.2,
+        "di_minus": 24.24
       },
-      "OBV": -3647.2,
+      "OBV": -2367.28,
       "Support_Resistance": {
         "resistance": 47442.16,
-        "support": 45738,
-        "resistance_distance_pct": 3.26,
-        "support_distance_pct": 0.45
+        "support": 45391.25,
+        "resistance_distance_pct": 3.18,
+        "support_distance_pct": 1.29
       },
       "Parabolic_SAR": {
-        "sar": 47065.80159,
+        "sar": 46517.708061,
         "trend": -1,
         "is_bullish": false
       },
@@ -143,250 +146,47 @@
       "signal_details": [
         "MACD_bearish",
         "EMA_golden_cross",
-        "WilliamsR_oversold",
-        "Strong_trend",
-        "SAR_bearish"
-      ]
-    },
-    "4h": {
-      "price": 45945.84,
-      "volume": 1389.92,
-      "RSI": 47.48,
-      "Stoch_K": 23.7,
-      "Stoch_D": 54.85,
-      "MACD": {
-        "line": 214.54552943,
-        "signal": 247.18747153,
-        "histogram": -32.6419421
-      },
-      "EMA_50": 46403.431229,
-      "EMA_200": 51950.741773,
-      "Bollinger_Bands": {
-        "upper": 47957.212194,
-        "middle": 46185.88,
-        "lower": 44414.547806,
-        "bandwidth": 7.67
-      },
-      "Volume_SMA_20": 3271.22,
-      "ATR": 785.24071429,
-      "Williams_R": -76.3,
-      "CCI": -9.03,
-      "ADX": {
-        "adx": 2.05,
-        "di_plus": 18.27,
-        "di_minus": 17.54
-      },
-      "OBV": -161165.78,
-      "Support_Resistance": {
-        "resistance": 47478,
-        "support": 43817.8,
-        "resistance_distance_pct": 3.33,
-        "support_distance_pct": 4.63
-      },
-      "Parabolic_SAR": {
-        "sar": 45619.103114,
-        "trend": 1,
-        "is_bullish": true
-      },
-      "signal": "neutral",
-      "signal_score": -1,
-      "signal_details": [
-        "MACD_bearish",
-        "EMA_death_cross",
-        "SAR_bullish",
-        "Low_volume"
-      ]
-    }
-  },
-  "ETHUSDT": {
-    "5m": {
-      "price": 1517.79,
-      "volume": 331.28,
-      "RSI": 35.1,
-      "Stoch_K": 26.58,
-      "Stoch_D": 22.19,
-      "MACD": {
-        "line": -5.42454576,
-        "signal": -4.23852454,
-        "histogram": -1.18602123
-      },
-      "EMA_50": 1532.140659,
-      "EMA_200": 1542.204433,
-      "Bollinger_Bands": {
-        "upper": 1546.929211,
-        "middle": 1528.238,
-        "lower": 1509.546789,
-        "bandwidth": 2.45
-      },
-      "Volume_SMA_20": 1118.54,
-      "ATR": 4.90714286,
-      "Williams_R": -73.42,
-      "CCI": -92.75,
-      "ADX": {
-        "adx": 58.26,
-        "di_plus": 8.74,
-        "di_minus": 33.13
-      },
-      "OBV": -23497.15,
-      "Support_Resistance": {
-        "resistance": 1542.82,
-        "support": 1511.44,
-        "resistance_distance_pct": 1.65,
-        "support_distance_pct": 0.42
-      },
-      "Parabolic_SAR": {
-        "sar": 1527.558171,
-        "trend": -1,
-        "is_bullish": false
-      },
-      "signal": "sell",
-      "signal_score": -4,
-      "signal_details": [
-        "MACD_bearish",
-        "EMA_death_cross",
-        "Strong_trend",
         "SAR_bearish",
         "Low_volume"
       ]
     },
-    "15m": {
-      "price": 1517.79,
-      "volume": 2905.97,
-      "RSI": 32.27,
-      "Stoch_K": 20.24,
-      "Stoch_D": 19.23,
-      "MACD": {
-        "line": -6.17472039,
-        "signal": -4.20916232,
-        "histogram": -1.96555807
-      },
-      "EMA_50": 1540.158117,
-      "EMA_200": 1544.293408,
-      "Bollinger_Bands": {
-        "upper": 1554.009916,
-        "middle": 1534.9775,
-        "lower": 1515.945084,
-        "bandwidth": 2.48
-      },
-      "Volume_SMA_20": 2904.11,
-      "ATR": 8.56142857,
-      "Williams_R": -79.76,
-      "CCI": -161.13,
-      "ADX": {
-        "adx": 50.99,
-        "di_plus": 12.87,
-        "di_minus": 39.65
-      },
-      "OBV": 2220.68,
-      "Support_Resistance": {
-        "resistance": 1553.49,
-        "support": 1511.44,
-        "resistance_distance_pct": 2.35,
-        "support_distance_pct": 0.42
-      },
-      "Parabolic_SAR": {
-        "sar": 1543.10921,
-        "trend": -1,
-        "is_bullish": false
-      },
-      "signal": "sell",
-      "signal_score": -4,
-      "signal_details": [
-        "MACD_bearish",
-        "EMA_death_cross",
-        "Strong_trend",
-        "SAR_bearish"
-      ]
-    },
-    "1h": {
-      "price": 1517.79,
-      "volume": 9708.9,
-      "RSI": 39.1,
-      "Stoch_K": 8.65,
-      "Stoch_D": 19.51,
-      "MACD": {
-        "line": -5.05515889,
-        "signal": -1.77939614,
-        "histogram": -3.27576275
-      },
-      "EMA_50": 1534.453523,
-      "EMA_200": 1482.455164,
-      "Bollinger_Bands": {
-        "upper": 1567.850269,
-        "middle": 1543.4225,
-        "lower": 1518.994731,
-        "bandwidth": 3.17
-      },
-      "Volume_SMA_20": 10080.03,
-      "ATR": 19.03785714,
-      "Williams_R": -91.35,
-      "CCI": -181.11,
-      "ADX": {
-        "adx": 30.03,
-        "di_plus": 16.68,
-        "di_minus": 30.99
-      },
-      "OBV": 102989.27,
-      "Support_Resistance": {
-        "resistance": 1584.89,
-        "support": 1511.44,
-        "resistance_distance_pct": 4.42,
-        "support_distance_pct": 0.42
-      },
-      "Parabolic_SAR": {
-        "sar": 1572.128999,
-        "trend": -1,
-        "is_bullish": false
-      },
-      "signal": "neutral",
-      "signal_score": 2,
-      "signal_details": [
-        "Stoch_oversold",
-        "MACD_bearish",
-        "EMA_golden_cross",
-        "BB_oversold",
-        "WilliamsR_oversold",
-        "Strong_trend",
-        "SAR_bearish"
-      ]
-    },
     "4h": {
-      "price": 1517.79,
-      "volume": 21339.54,
-      "RSI": 52.37,
-      "Stoch_K": 27.57,
-      "Stoch_D": 54.21,
+      "price": 45982.2,
+      "volume": 2492.57,
+      "RSI": 48.36,
+      "Stoch_K": 28.32,
+      "Stoch_D": 30.4,
       "MACD": {
-        "line": 26.36951911,
-        "signal": 30.56053744,
-        "histogram": -4.19101834
+        "line": 141.68757222,
+        "signal": 221.42625037,
+        "histogram": -79.73867815
       },
-      "EMA_50": 1486.556919,
-      "EMA_200": 1559.440835,
+      "EMA_50": 46372.988045,
+      "EMA_200": 51821.524895,
       "Bollinger_Bands": {
-        "upper": 1616.704288,
-        "middle": 1521,
-        "lower": 1425.295712,
-        "bandwidth": 12.58
+        "upper": 47910.148442,
+        "middle": 46224.561,
+        "lower": 44538.973558,
+        "bandwidth": 7.29
       },
-      "Volume_SMA_20": 52250.75,
-      "ATR": 34.875,
-      "Williams_R": -72.43,
-      "CCI": 6.59,
+      "Volume_SMA_20": 3271,
+      "ATR": 799.95285714,
+      "Williams_R": -71.68,
+      "CCI": -33.74,
       "ADX": {
-        "adx": 0.6,
-        "di_plus": 18.91,
-        "di_minus": 18.69
+        "adx": 5.36,
+        "di_plus": 16.92,
+        "di_minus": 18.84
       },
-      "OBV": -1430802.7,
+      "OBV": -158057.38,
       "Support_Resistance": {
-        "resistance": 1589.97,
-        "support": 1415.08,
-        "resistance_distance_pct": 4.76,
-        "support_distance_pct": 6.77
+        "resistance": 47478,
+        "support": 43817.8,
+        "resistance_distance_pct": 3.25,
+        "support_distance_pct": 4.71
       },
       "Parabolic_SAR": {
-        "sar": 1582.0996,
+        "sar": 47438.6544,
         "trend": -1,
         "is_bullish": false
       },
@@ -395,10 +195,209 @@
       "signal_details": [
         "MACD_bearish",
         "EMA_death_cross",
-        "SAR_bearish",
-        "Low_volume"
+        "SAR_bearish"
       ]
     }
   },
-  "updated_at": "2026-12-21T01:28:21Z"
+  "ETHUSDT": {
+    "5m": {
+      "price": 1522.04,
+      "volume": 192.54,
+      "RSI": 61.77,
+      "Stoch_K": 62.08,
+      "Stoch_D": 57.74,
+      "MACD": {
+        "line": 2.41837479,
+        "signal": 2.49954301,
+        "histogram": -0.08116823
+      },
+      "EMA_50": 1516.323386,
+      "EMA_200": 1523.480256,
+      "Bollinger_Bands": {
+        "upper": 1525.038518,
+        "middle": 1520.0025,
+        "lower": 1514.966482,
+        "bandwidth": 0.66
+      },
+      "Volume_SMA_20": 838.77,
+      "ATR": 2.15928571,
+      "Williams_R": -37.92,
+      "CCI": 75.92,
+      "ADX": {
+        "adx": 38.96,
+        "di_plus": 27.94,
+        "di_minus": 12.27
+      },
+      "OBV": -21005.3,
+      "Support_Resistance": {
+        "resistance": 1525.96,
+        "support": 1510.62,
+        "resistance_distance_pct": 0.26,
+        "support_distance_pct": 0.75
+      },
+      "Parabolic_SAR": {
+        "sar": 1518.146016,
+        "trend": 1,
+        "is_bullish": true
+      },
+      "signal": "neutral",
+      "signal_score": 0,
+      "signal_details": [
+        "MACD_bearish",
+        "EMA_death_cross",
+        "Strong_trend",
+        "SAR_bullish",
+        "Low_volume"
+      ]
+    },
+    "15m": {
+      "price": 1522.04,
+      "volume": 192.54,
+      "RSI": 57.37,
+      "Stoch_K": 82.55,
+      "Stoch_D": 80.38,
+      "MACD": {
+        "line": -0.03483133,
+        "signal": -2.36936062,
+        "histogram": 2.33452928
+      },
+      "EMA_50": 1522.914454,
+      "EMA_200": 1542.216572,
+      "Bollinger_Bands": {
+        "upper": 1524.689293,
+        "middle": 1512.4575,
+        "lower": 1500.225707,
+        "bandwidth": 1.62
+      },
+      "Volume_SMA_20": 2493.85,
+      "ATR": 4.82142857,
+      "Williams_R": -17.45,
+      "CCI": 112.3,
+      "ADX": {
+        "adx": 17.78,
+        "di_plus": 27.08,
+        "di_minus": 18.9
+      },
+      "OBV": -47940.8,
+      "Support_Resistance": {
+        "resistance": 1525.96,
+        "support": 1496.25,
+        "resistance_distance_pct": 0.26,
+        "support_distance_pct": 1.69
+      },
+      "Parabolic_SAR": {
+        "sar": 1513.42771,
+        "trend": 1,
+        "is_bullish": true
+      },
+      "signal": "neutral",
+      "signal_score": -2,
+      "signal_details": [
+        "Stoch_overbought",
+        "MACD_bullish",
+        "EMA_death_cross",
+        "WilliamsR_overbought",
+        "SAR_bullish",
+        "Low_volume"
+      ]
+    },
+    "1h": {
+      "price": 1522.04,
+      "volume": 4689.47,
+      "RSI": 45.48,
+      "Stoch_K": 43.91,
+      "Stoch_D": 38.28,
+      "MACD": {
+        "line": -8.79188166,
+        "signal": -7.263567,
+        "histogram": -1.52831465
+      },
+      "EMA_50": 1529.681185,
+      "EMA_200": 1484.887324,
+      "Bollinger_Bands": {
+        "upper": 1568.000705,
+        "middle": 1531.873,
+        "lower": 1495.745295,
+        "bandwidth": 4.72
+      },
+      "Volume_SMA_20": 12180.63,
+      "ATR": 16.12214286,
+      "Williams_R": -56.09,
+      "CCI": -48.82,
+      "ADX": {
+        "adx": 20.89,
+        "di_plus": 17.59,
+        "di_minus": 26.88
+      },
+      "OBV": 115952.09,
+      "Support_Resistance": {
+        "resistance": 1584.89,
+        "support": 1493.01,
+        "resistance_distance_pct": 4.13,
+        "support_distance_pct": 1.91
+      },
+      "Parabolic_SAR": {
+        "sar": 1549.294156,
+        "trend": -1,
+        "is_bullish": false
+      },
+      "signal": "neutral",
+      "signal_score": -1,
+      "signal_details": [
+        "MACD_bearish",
+        "EMA_golden_cross",
+        "SAR_bearish",
+        "Low_volume"
+      ]
+    },
+    "4h": {
+      "price": 1522.04,
+      "volume": 36565.35,
+      "RSI": 53.1,
+      "Stoch_K": 29.94,
+      "Stoch_D": 33.25,
+      "MACD": {
+        "line": 22.59862188,
+        "signal": 28.80057432,
+        "histogram": -6.20195244
+      },
+      "EMA_50": 1487.447094,
+      "EMA_200": 1556.270573,
+      "Bollinger_Bands": {
+        "upper": 1612.720125,
+        "middle": 1524.561,
+        "lower": 1436.401875,
+        "bandwidth": 11.57
+      },
+      "Volume_SMA_20": 51701.49,
+      "ATR": 34.37857143,
+      "Williams_R": -70.06,
+      "CCI": -10.91,
+      "ADX": {
+        "adx": 8.25,
+        "di_plus": 17.39,
+        "di_minus": 20.52
+      },
+      "OBV": -1405626.95,
+      "Support_Resistance": {
+        "resistance": 1589.97,
+        "support": 1415.08,
+        "resistance_distance_pct": 4.46,
+        "support_distance_pct": 7.03
+      },
+      "Parabolic_SAR": {
+        "sar": 1576.754224,
+        "trend": -1,
+        "is_bullish": false
+      },
+      "signal": "sell",
+      "signal_score": -3,
+      "signal_details": [
+        "MACD_bearish",
+        "EMA_death_cross",
+        "SAR_bearish"
+      ]
+    }
+  },
+  "updated_at": "2026-12-21T07:46:36Z"
 }
